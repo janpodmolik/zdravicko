@@ -2,15 +2,15 @@
   "notices": [
     {
       "active": true,
-      "message": "V pátek 13.11. a pondělí 16.11. neordinujeme. Telefonické konzultace možné na čísle 731 232 333. Akutní případy ošetří MUDr. Alena Lošťáková.",
+      "message": "Ve čtvrtek 10.12. zkrácená ordinační doba",
       "type": "warning",
-      "closed": true,
-      "showSubstituteDoctor": true,
+      "closed": false,
+      "showSubstituteDoctor": false,
       "showEarly": true,
-      "hoursFrom": "",
-      "hoursTo": "",
-      "validFrom": "2026-11-13",
-      "validTo": "2026-11-17"
+      "hoursFrom": "07:30",
+      "hoursTo": "13:00",
+      "validFrom": "2026-12-10",
+      "validTo": "2026-12-10"
     }
   ]
 }
