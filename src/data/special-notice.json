@@ -23,6 +23,18 @@
       "hoursTo": "12:00",
       "validFrom": "2026-12-28",
       "validTo": "2026-12-30"
+    },
+    {
+      "active": false,
+      "message": "Na Silvestra 31.12. a během prodlouženého víkendu se státním svátkem ošetření cestou LPS Nemocnice Přerov.",
+      "type": "warning",
+      "closed": true,
+      "showSubstituteDoctor": false,
+      "showEarly": true,
+      "hoursFrom": "",
+      "hoursTo": "",
+      "validFrom": "2026-12-31",
+      "validTo": "2027-01-03"
     }
   ]
 }
