@@ -2,15 +2,15 @@
   "notices": [
     {
       "active": true,
-      "message": "V pondělí 14.12. zkrácená ordinační doba",
+      "message": "V týdnu 21.-23.12. má Zdravíčko dovolenou🎄Jako vždy nás zastupuje MUDr. Alena Lošťáková. Přejeme krásné Vánoce!♥️",
       "type": "warning",
-      "closed": false,
-      "showSubstituteDoctor": false,
+      "closed": true,
+      "showSubstituteDoctor": true,
       "showEarly": true,
-      "hoursFrom": "07:30",
-      "hoursTo": "12:30",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-14"
+      "hoursFrom": "",
+      "hoursTo": "",
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-23"
     }
   ]
 }
