@@ -11,6 +11,18 @@
       "hoursTo": "",
       "validFrom": "2026-12-21",
       "validTo": "2026-12-23"
+    },
+    {
+      "active": false,
+      "message": "V týdnu 28.-30.12. zkrácená ordinační doba🎄",
+      "type": "warning",
+      "closed": false,
+      "showSubstituteDoctor": false,
+      "showEarly": true,
+      "hoursFrom": "07:30",
+      "hoursTo": "12:00",
+      "validFrom": "2026-12-28",
+      "validTo": "2026-12-30"
     }
   ]
 }
