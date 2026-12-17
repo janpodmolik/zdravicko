@@ -2,7 +2,7 @@
   "notices": [
     {
       "active": true,
-      "message": "V týdnu 21.-23.12. má Zdravíčko dovolenou🎄Jako vždy nás zastupuje MUDr. Alena Lošťáková. Přejeme krásné Vánoce!♥️",
+      "message": "V týdnu 21.-23.12. má Zdravíčko dovolenou🎄Jako vždy nás zastupuje MUDr. Alena Lošťáková. O státních svátcích a víkendu ošetření cestou LPS Nemocnice Přerov. Přejeme krásné Vánoce!♥️",
       "type": "warning",
       "closed": true,
       "showSubstituteDoctor": true,
@@ -13,7 +13,7 @@
       "validTo": "2026-12-23"
     },
     {
-      "active": false,
+      "active": true,
       "message": "V týdnu 28.-30.12. zkrácená ordinační doba🎄",
       "type": "warning",
       "closed": false,
@@ -25,7 +25,7 @@
       "validTo": "2026-12-30"
     },
     {
-      "active": false,
+      "active": true,
       "message": "Na Silvestra 31.12. a během prodlouženého víkendu se státním svátkem ošetření cestou LPS Nemocnice Přerov.",
       "type": "warning",
       "closed": true,
