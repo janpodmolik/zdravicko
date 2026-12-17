@@ -2,6 +2,18 @@
   "notices": [
     {
       "active": true,
+      "message": "Dnes zkrácená ordinační doba.",
+      "type": "warning",
+      "closed": false,
+      "showSubstituteDoctor": false,
+      "showEarly": true,
+      "hoursFrom": "07:30",
+      "hoursTo": "12:00",
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-17"
+    },
+    {
+      "active": true,
       "message": "V týdnu 21.-23.12. má Zdravíčko dovolenou🎄Jako vždy nás zastupuje MUDr. Alena Lošťáková. O státních svátcích a víkendu ošetření cestou LPS Nemocnice Přerov. Přejeme krásné Vánoce!♥️",
       "type": "warning",
       "closed": true,
